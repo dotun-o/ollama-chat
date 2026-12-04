@@ -49,6 +49,11 @@ function ChatWindow() {
       <main>
         <div className="fixed-top">
           <NotifcationBanner
+            text={"With the recent end of the Ollama Cloud free tier, this app no longer works; it will be retired and replaced."}
+            severity="warning"
+            shouldShow={true}
+          />
+          <NotifcationBanner
             text={state.notification.message}
             severity={state.notification.severity}
             shouldShow={state.notification.message !== ""}

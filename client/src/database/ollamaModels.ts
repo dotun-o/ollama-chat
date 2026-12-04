@@ -243,21 +243,6 @@ export default {
       }
     },
     {
-      "name": "nemotron-3-nano:30b",
-      "model": "nemotron-3-nano:30b",
-      "modified_at": "2025-12-15T00:00:00Z",
-      "size": 32645090390,
-      "digest": "a4b4f1851393",
-      "details": {
-        "parent_model": "",
-        "format": "",
-        "family": "",
-        "families": null,
-        "parameter_size": "",
-        "quantization_level": ""
-      }
-    },
-    {
       "name": "gemma4:31b",
       "model": "gemma4:31b",
       "modified_at": "2026-04-02T09:00:00-08:00",
